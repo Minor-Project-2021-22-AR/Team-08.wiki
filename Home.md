@@ -1,2 +1,0 @@
-Welcome to the Team-08 wiki!YELLARU BANNI DELTA ROBOT KODTHIVI
-
