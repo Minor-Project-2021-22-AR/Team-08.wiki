@@ -6,4 +6,4 @@
 |Pick| Grippers| Magnets| Vacuum Heads| Adhesive Dispensing|
 |Control unit| Buttons| Touchpad| Keypad| Gestures
 |Place| Grippers| Magnets| Vacuum Heads| Adhesive Dispensing| 
-|Feedback| 
+|Feedback|LCD Display|
