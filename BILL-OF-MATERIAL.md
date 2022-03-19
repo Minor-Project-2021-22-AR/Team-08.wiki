@@ -1,4 +1,4 @@
-|SL.no|PART NAME|SPECIFICATION |QUANTITY | PRICE |
+|SL.no|PART NAME|SPECIFICATION |QUANTITY | APPROXIMATE PRICE |
 |------|---------|--------------|---------|--------|
 |1.| ARDUINO UNO|MICROCONTROLLER BOARD BASED ON ATmega328 which contains 14 digital input/output pins|1|500|
 |2.|lcd panel|16x2 (1602) Character Green Backlight LCD Display|1|135|
