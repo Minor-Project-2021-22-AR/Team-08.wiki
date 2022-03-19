@@ -1,1 +1,11 @@
-lnitgli
+|Selection Criteria|Design A|Design B|Design C|Design D|Design E|
+|------------|-----------------|--------|-------|------|-------|
+|Compact design|+|-|+|+|0|
+|Ease of manufacturing|-|-|-|-|-|
+|Structural stability|-|+|0|0|0|
+|Affordability|+|0|+|0|0|
+|Aesthetically Sober|+|-|+|-|-|
+|Safety|0|0|0|0|0|
+|Ease of use|0|0|0|-|+|
+|Pluses|3|1|3|1|1|
+|Minuses|2|3|3|3|4|
