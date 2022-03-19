@@ -1,13 +1,13 @@
 |SL.no|PART NAME|SPECIFICATION |QUANTITY | PRICE |
 |------|---------|--------------|---------|--------|
 |1.| ARDUINO UNO|MICROCONTROLLER BOARD BASED ON ATmega328 which contains 14 digital input/output pins|1|500|
-|2.|lcd panel|16x2 (1602) Character Green Backlight LCD Display|1||135|
-|3.|allimuninum bar|
-|4.|acralic sheet|
-|5.|NUTS and bolts|
-|6.|magnetic gripper|
-|7.|wires|
-|8.|servo|
+|2.|lcd panel|16x2 (1602) Character Green Backlight LCD Display|1|135|
+|3.|allimuninum bar|-|-|-|
+|4.|acralic sheet|-|-|-|
+|5.|NUTS and bolts|-|-|-|
+|6.|magnetic gripper|-|1|-|
+|7.|wires|-|-|-|
+|8.|servo|Tower Pro SG90 Servo - 9 gms |1|100|
 |9.|Led lights|20mA 28500mcd 5mm Round White|4|18|
 |10.|buzzer|5V Passive Buzzer|1|70|
 |11.|ultrasoniv sensor|HC-SR04|1|75|
