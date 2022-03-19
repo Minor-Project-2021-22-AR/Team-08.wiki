@@ -1,5 +1,5 @@
-Design A
-Design B
-Design C
-Design D
-Design E
+* Design A
+* Design B
+* Design C
+* Design D
+* Design E
