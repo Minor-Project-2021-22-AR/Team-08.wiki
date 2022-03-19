@@ -13,5 +13,5 @@
 |11.|ultrasoniv sensor|HC-SR04|1|75|
 |12.|ir sensor||1|35|
 |13.|DC motor|Centre Shaft DC Geared Motor|1|135|
-|14.|Battery|
+|14.|Battery|Li-Po|1|1100|
 
