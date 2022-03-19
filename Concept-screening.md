@@ -1,3 +1,17 @@
+Selection Criteria used for  concept screening:
+Compact design
+Ease of manufacturing
+Structural stability
+Affordability
+Aesthetically sober
+Safety
+And of ease of use
+
+
+
+
+
+
 |Selection Criteria|Design A|Design B|Design C|Design D|Design E|
 |------------|-----------------|--------|-------|------|-------|
 |Compact design|+|-|+|+|0|
