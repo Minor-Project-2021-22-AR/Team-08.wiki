@@ -1,0 +1,2 @@
+|**SL.NO**|**PART NAME**|**SPECIFICATION**|**QUANTITY**|**APPROXIMATE PRICE**|
+|----|---|------|
